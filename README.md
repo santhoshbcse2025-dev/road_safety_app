@@ -1,2 +1,2 @@
 # Arizo--The-Road-Saftey-App
-"An AI-powered road safety app featuring Cognitive Mode for driver focus detection, Wi-Fi Mesh for real-time hazard sharing, Near Miss Detection, an AI Chatbot for safety guidance, and Crash Triage for automatic emergency response. Open-source. MIT Licensed."
+"India's first AI-powered offline road safety platform — orchestrates drowsiness detection, Bluetooth mesh emergency messaging, crash SOS, multilingual traffic chatbot, and voice pothole reporting through an OpenSwarm-powered agent backend.."
